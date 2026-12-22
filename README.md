@@ -1,3 +1,11 @@
-clean_name
-A Programm that asks for users name and age and Responses with a sentence in which the users name ist capitilized and striped and is told how old he will be in 10 Years
-run by python clean_name.py
+# clean_name.py
+The program asks for the user's name and age.
+It answers with the name capitalized and cleaned of extra whitespace, and tells the user how old they will be in 10 years.
+# use
+```bash
+python clean_name.py
+```
+# example
+```
+Krass Test Name, in 10 Jahren bist du dann einfach schon 30 Jahre alt.
+```
